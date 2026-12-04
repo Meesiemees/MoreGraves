@@ -1,0 +1,23 @@
+name: MoreGraves
+version: ${version}
+main: com.example.moregraves.MoreGravesPlugin
+api-version: '1.21'
+author: Mees
+description: Graves for Paper 26.2x and modern Bukkit/Spigot servers.
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  moregraves:
+    description: Reload MoreGraves or change grave settings.
+    usage: /moregraves <reload|lifetime [show|set|add|remove|reset] [time]|access <public|owner|admins>|admin <list|tp|restore|remove|givecompass> [player]>
+    permission: moregraves.admin
+  lang:
+    description: Change your MoreGraves language.
+    usage: /lang <language>
+
+permissions:
+  moregraves.admin:
+    default: op
+  moregraves.open.others:
+    default: op

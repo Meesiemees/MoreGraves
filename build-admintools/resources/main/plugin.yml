@@ -1,0 +1,23 @@
+name: MoreGraves
+version: 1.6.14-admintools
+main: com.example.moregraves.MoreGravesPlugin
+api-version: '1.21'
+author: Mees
+description: Graves for Minecraft 1.21.x on Bukkit, Spigot and Paper.
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  moregraves:
+    description: Reload MoreGraves or change grave settings.
+    usage: /moregraves <reload|lifetime [show|set|add|remove|reset] [time]|access [public|admins]|admin <tp|restore|remove> <player>>
+    permission: moregraves.admin
+  lang:
+    description: Change your MoreGraves language.
+    usage: /lang <language>
+
+permissions:
+  moregraves.admin:
+    default: op
+  moregraves.open.others:
+    default: op

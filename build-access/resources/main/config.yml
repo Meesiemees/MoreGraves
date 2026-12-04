@@ -1,0 +1,23 @@
+language:
+  default: en
+
+grave:
+  lifetime-seconds: 10800
+  use-custom-head: true
+  head-style: tombstone
+  head-styles:
+    - tombstone
+    - grave
+    - dark
+  block: PLAYER_HEAD
+  marker-block: AIR
+  hologram-height: 1.15
+  only-owner-can-open: false
+  search-radius: 5
+  update-interval-ticks: 20
+  particles:
+    enabled: true
+    type: SOUL_FIRE_FLAME
+    count: 10
+    spread: 0.28
+    extra: 0.02
